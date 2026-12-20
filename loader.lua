@@ -2,7 +2,8 @@
      AZURJ LOADER — bản rút gọn phát cho khách
      Khách chỉ cần dán 1 dòng này vào executor:
 
-       loadstring(game:HttpGet("https://raw.githubusercontent.com/<user>/<repo>/main/loader.lua"))()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/AzurCongDai/AzurJPvp/main/loader.lua"))()
+
 
      Loader có 3 việc:
        1. Cache script chính trong máy (load lần 2 nhanh hơn nhiều)
@@ -10,8 +11,8 @@
        3. Chạy script chính (script chính tự lo phần key)
 ============================================================ ]]
 
-local MAIN_URL = "https://raw.githubusercontent.com/USER/REPO/main/AzurJ-PVP.lua"
-local FALLBACK = "https://cdn.jsdelivr.net/gh/USER/REPO@main/AzurJ-PVP.lua"
+local MAIN_URL = "https://raw.githubusercontent.com/AzurCongDai/AzurJPvp/main/Main.lua"
+local FALLBACK = "https://cdn.jsdelivr.net/gh/AzurCongDai/AzurJPvp@main/Main.lua"
 
 local CACHE_FILE = "azurj_main.lua"
 local CACHE_TTL  = 6 * 60 * 60          -- 6 tiếng thì tự tải lại
